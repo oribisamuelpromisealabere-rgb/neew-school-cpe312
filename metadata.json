@@ -1,0 +1,6 @@
+{
+  "name": "Investment Tracker",
+  "description": "An investment app where you can deposit, withdraw, and track your balance and transactional history in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
